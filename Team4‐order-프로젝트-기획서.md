@@ -50,4 +50,6 @@
 
 ## 예산
 
-[[프로젝트 예산](https://www.notion.so/72bbb0dae3724eb093200ebecc5a30c2?pvs=21)](https://www.notion.so/72bbb0dae3724eb093200ebecc5a30c2?pvs=21)
+|상품|비용|비용 유형|
+|----|---|---------|
+|AWS|300,000|------|
