@@ -104,8 +104,9 @@ Team4-order / OMS 프로젝트
 
 ---------
 
-# 💡 메뉴 구성도
+# 💡 화면 설계서
 
+## 메뉴 구성도
 [메뉴 구성도 Draw.io url](https://drive.google.com/file/d/1cb9fsX34R23Ddas5cwUU5vilhxbYApjM/view?usp=sharing)
 
-
+## 메뉴 목록
