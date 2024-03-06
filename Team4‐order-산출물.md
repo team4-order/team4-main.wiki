@@ -102,3 +102,10 @@ Team4-order / OMS 프로젝트
 - API 기능: 외부 서비스나 애플리케이션에서 주문 관련 데이터를 호출할 수 있는 API가 필요함
 - 보안 기능: 사용자 및 주문 데이터의 보안을 유지하기 위한 보안 기능이 필요함
 
+---------
+
+# 💡 메뉴 구성도
+
+[메뉴 구성도 Draw.io url](https://drive.google.com/file/d/1cb9fsX34R23Ddas5cwUU5vilhxbYApjM/view?usp=sharing)
+
+
