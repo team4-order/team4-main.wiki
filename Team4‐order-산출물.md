@@ -112,7 +112,9 @@ Team4-order / OMS 프로젝트
 ## 메뉴 목록
 
 # 💡 시스템 구성도
-https://drive.google.com/file/d/1MHLzWSIlHsOWa5v96wynSAiFgIxOqX3V/view?usp=sharing
+24-03-07 진행 중..
+- https://drive.google.com/file/d/1MHLzWSIlHsOWa5v96wynSAiFgIxOqX3V/view?usp=sharing
+------
 
 # 💡 ERD
 <details>
