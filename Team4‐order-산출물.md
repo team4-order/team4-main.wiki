@@ -110,3 +110,145 @@ Team4-order / OMS 프로젝트
 [메뉴 구성도 Draw.io url](https://drive.google.com/file/d/1cb9fsX34R23Ddas5cwUU5vilhxbYApjM/view?usp=sharing)
 
 ## 메뉴 목록
+
+# 💡 시스템 구성도
+https://drive.google.com/file/d/1MHLzWSIlHsOWa5v96wynSAiFgIxOqX3V/view?usp=sharing
+
+# 💡 ERD
+<details>
+  <summary>sql 정보 확인하기</summary>
+
+```
+CREATE TABLE `배송` (
+	`delivery_number`	varchar(30)	NOT NULL,
+	`delivery_update`	varchar	NULL,
+	`order_number`	varchar(50)	NULL
+);
+
+CREATE TABLE `상품` (
+	`Key`	varchar(30)	NOT NULL,
+	`goods_situation`	varchar(100)	NULL,
+	`goods_introduce`	varchar(500)	NULL,
+	`quantity`	long	NULL,
+	`member_number`	varchar(30)	NOT NULL
+);
+
+CREATE TABLE `주문` (
+	`order_number`	varchar(50)	NULL,
+	`member_number`	varchar(30)	NOT NULL
+);
+
+CREATE TABLE `질문` (
+	`question_number`	int	NOT NULL,
+	`question_title`	varchar(100)	NULL,
+	`question_detail`	varchar(1000)	NULL,
+	`question_views`	int	NULL,
+	`member_number`	varchar(30)	NOT NULL
+);
+
+CREATE TABLE `결제` (
+	`payment_number`	varchar(30)	NOT NULL,
+	`Field`	boolean	NULL,
+	`Field2`	VARCHAR(255)	NULL,
+	`member_number`	varchar(30)	NOT NULL
+);
+
+CREATE TABLE `답변` (
+	`answer_number`	varchar(30)	NOT NULL,
+	`answer_detail`	varchar(1000)	NULL,
+	`Key2`	varchar(30)	NOT NULL
+);
+
+CREATE TABLE `회원` (
+	`member_number`	varchar(30)	NOT NULL,
+	`member_name`	varchar(30)	NULL,
+	`member_password`	varchar(50)	NULL,
+	`business_number`	varchar(20)	NULL,
+	`role`	varchar(10)	NULL,
+	`Field7`	varchar(150)	NULL
+);
+
+CREATE TABLE `태그` (
+	`Field`	varchar(30)	NULL,
+	`member_number`	varchar(30)	NOT NULL
+);
+
+CREATE TABLE `주문 상품` (
+	`order_number`	varchar(50)	NULL,
+	`goods_number`	varchar(30)	NOT NULL,
+	`quantity`	long	NOT NULL
+);
+
+CREATE TABLE `Untitled` (
+	`Key`	VARCHAR(255)	NOT NULL,
+	`Key2`	varchar(30)	NOT NULL,
+	`Field`	varchar(30)	NULL
+);
+
+ALTER TABLE `배송` ADD CONSTRAINT `PK_배송` PRIMARY KEY (
+	`delivery_number`
+);
+
+ALTER TABLE `상품` ADD CONSTRAINT `PK_상품` PRIMARY KEY (
+	`Key`
+);
+
+ALTER TABLE `주문` ADD CONSTRAINT `PK_주문` PRIMARY KEY (
+	`order_number`
+);
+
+ALTER TABLE `질문` ADD CONSTRAINT `PK_질문` PRIMARY KEY (
+	`question_number`
+);
+
+ALTER TABLE `결제` ADD CONSTRAINT `PK_결제` PRIMARY KEY (
+	`payment_number`
+);
+
+ALTER TABLE `답변` ADD CONSTRAINT `PK_답변` PRIMARY KEY (
+	`answer_number`
+);
+
+ALTER TABLE `회원` ADD CONSTRAINT `PK_회원` PRIMARY KEY (
+	`member_number`
+);
+
+ALTER TABLE `태그` ADD CONSTRAINT `PK_태그` PRIMARY KEY (
+	`Field`,
+	`member_number`
+);
+
+ALTER TABLE `주문 상품` ADD CONSTRAINT `PK_주문 상품` PRIMARY KEY (
+	`order_number`,
+	`goods_number`
+);
+
+ALTER TABLE `Untitled` ADD CONSTRAINT `PK_UNTITLED` PRIMARY KEY (
+	`Key`
+);
+
+ALTER TABLE `태그` ADD CONSTRAINT `FK_회원_TO_태그_1` FOREIGN KEY (
+	`member_number`
+)
+REFERENCES `회원` (
+	`member_number`
+);
+
+ALTER TABLE `주문 상품` ADD CONSTRAINT `FK_주문_TO_주문 상품_1` FOREIGN KEY (
+	`order_number`
+)
+REFERENCES `주문` (
+	`order_number`
+);
+
+ALTER TABLE `주문 상품` ADD CONSTRAINT `FK_상품_TO_주문 상품_1` FOREIGN KEY (
+	`goods_number`
+)
+REFERENCES `상품` (
+	`Key`
+);
+
+</details>
+```
+![주문 ERD](https://github.com/team4-order/team4-main/assets/125641153/bff2a45b-f9bc-4979-9461-6360e813b010)
+
