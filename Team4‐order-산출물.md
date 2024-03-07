@@ -248,7 +248,8 @@ REFERENCES `상품` (
 	`Key`
 );
 
-</details>
+
 ```
 ![주문 ERD](https://github.com/team4-order/team4-main/assets/125641153/bff2a45b-f9bc-4979-9461-6360e813b010)
 
+</details>
